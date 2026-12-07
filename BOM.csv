@@ -1,0 +1,9 @@
+﻿,Name,Description,Designator,Part Number,Price,Qty
+,100uF,Aluminum Electrolytic Capacitors (Radial Lead Type) 100uF ±20% 16V,C1,Panasonic ECEA1CKA101I,0.3369,1
+,10uF,Aluminum Electrolytic Capacitors (Radial Lead Type) 10uF ±20% 50V,"C2, C6","Panasonic EEUFR1H100B, ",0.76,2
+,1uF,Alum. Electrolytic Cap 1UF 63V 5MM Radial WCAP-ATG5 Series Lifetime 2000H +105OC,"C3, C4","Wurth Electronics 860020772005, ",,2
+,4.7nF,CAP FILM 4700PF 20% 1KVDC RADIAL,C5,Yageo Group PME271Y447MR30,1.35,1
+,1N4007,"Rectifier diode 1000 V 1 A DO-41, ,",D1,Diotec 1N4007,0.0326,1
+,100 kΩ logarithmic,MICRO-FIT PLUS SR VT HDR ASSY 30,P1,Molex 216571-3003,2.11923,1
+,"68k, 1M",RES 10 OHM 1/4W 5% AXIAL,"R1, R2","Yageo CFR-25JB-52-10R, ",,2
+,LM386N-4/NOPB,"Low Voltage Audio Power Amplifier, 8-pin MDIP, Pb-Free","U1, U2","Texas Instruments LM386N-4/NOPB, ",2.26051,2
